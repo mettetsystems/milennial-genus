@@ -1,5 +1,7 @@
 # The Millennial Genius
 
+<img src="assets/millennial-genius-logo.jpg" alt="The Millennial Genius" width="280">
+
 Classical thinking exercises for the modern mind.
 
 An expansive mind. A flexible intellect. An enduring curiosity.
@@ -90,6 +92,7 @@ This is a curriculum map, not 1,300 finished lessons. Later modules, assessments
 
 | File | Role |
 |---|---|
+| `assets/millennial-genius-logo.jpg` | Project logo |
 | `Millennial_Genius_101-501_Curriculum_Overview_v2.docx` | Governing overview: cognitive course plus the Lexical Precision companion |
 | `Millennial_Genius_101-501_Curriculum_Overview.docx` | Earlier overview of the cognitive course alone |
 | `Millennial_Genius_Lexical_Precision_101-501_Curriculum.docx` | Full vocabulary curriculum, including the month-01 word list |
